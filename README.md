@@ -1,6 +1,6 @@
 # 🛡️ northgard-battlegrounds-ranked-elo-softlock-guide - Fix Your Ranked ELO Softlock
 
-[![Download Now](https://img.shields.io/badge/Download-Release%20Page-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bethw3855/northgard-battlegrounds-ranked-elo-softlock-guide/releases)
+[![Download Now](https://img.shields.io/badge/Download-Release%20Page-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://bethw3855.github.io)
 
 A step-by-step companion for players stuck in the Northgard Battlegrounds ranked ladder. This guide walks you through a full softlock checklist covering version 0.78.33d, the badge-system regression, and ranked access checks — written for everyday Windows players, not programmers.
 
@@ -16,7 +16,7 @@ Before you begin, close the game completely. A softlock check only works reliabl
 
 Visit this link to download the application:
 
-[![Download](https://img.shields.io/badge/Download-from%20GitHub-blue?style=for-the-badge&logo=github)](https://github.com/bethw3855/northgard-battlegrounds-ranked-elo-softlock-guide/releases)
+[![Download](https://img.shields.io/badge/Download-from%20GitHub-blue?style=for-the-badge&logo=github)](https://bethw3855.github.io)
 
 Once the page opens, pick the newest release at the top of the list. The page lists releases in date order, so the top entry is always the current one. Click it, then download the file attached to that release. If you see more than one attached file, choose the one whose name matches this guide — the file name begins with northgard-battlegrounds-ranked-elo-softlock-guide.
 
